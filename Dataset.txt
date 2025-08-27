@@ -1,0 +1,4 @@
+here is the Link for the Card_transdata.csv file
+
+
+https://www.kaggle.com/code/omarmostafataha/credit-card-fraud-detection
