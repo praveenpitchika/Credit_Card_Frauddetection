@@ -19,7 +19,7 @@ Credit card fraud is a major issue worldwide, with fraudsters using various tact
 ## 🛠 Installation & Setup
 ```bash
 # Clone the repository
-https://github.com/Sai-Kumar1729/Credit_Card_FraudDetection.git)cd credit-card-fraud-detection
+https://github.com/praveenpitchika/Credit_Card_Frauddetection/edit/main/
 
 ```
 
@@ -46,8 +46,6 @@ https://github.com/Sai-Kumar1729/Credit_Card_FraudDetection.git)cd credit-card-f
 | Decision Tree | 99.2% | 99.30% | 94.0 % | 96.5% |
 | KNeighborsClassifier | 99.83% | 99.80% | 98.39% | 99.09 |
 
-## 🙌 Contributions
-Feel free to fork this repo, improve it, and submit a pull request! 😊
 
 
 
